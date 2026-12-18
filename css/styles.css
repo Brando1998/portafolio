@@ -176,7 +176,7 @@ section{padding:5.5rem 2.5rem;position:relative}
 .node-link:hover{border-color:var(--ink);color:var(--accent)}
 
 /* ─── SKILLS TABLE ─── */
-.skills-table{display:grid;grid-template-columns:repeat(3,1fr);margin-top:1px;margin-left:1px}
+.skills-table{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));margin-top:1px;margin-left:1px}
 .skills-col{border:1px solid var(--border);margin-top:-1px;margin-left:-1px;padding:1.5rem}
 .col-head{font-family:var(--mono);font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--border)}
 .skill-row{display:flex;align-items:center;justify-content:space-between;gap:.75rem;font-size:.85rem;color:var(--ink2);padding:.45rem 0;font-family:var(--sans)}
